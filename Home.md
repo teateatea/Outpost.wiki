@@ -8,12 +8,12 @@ This project is currently in development. Please wait for a stable build.
 
 Cheers!
 
-Requirements:
+###Requirements:
 - Denizen Scripting Plugin (http://one.denizenscript.com/ircchat_denizen)
 - Message Constructor Library by Anthony (http://one.denizenscript.com/denizen/repo/entry/90)
 - Towny Plugin
 - VirtualPlayers plugin (https://dev.bukkit.org/projects/virtualplayers2)
 
-Installation:
+###Installation:
 - Put all .yml files into the .../plugins/Denizen/scripts folder
 - Reload denizen scripts
