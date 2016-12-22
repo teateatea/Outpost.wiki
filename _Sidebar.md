@@ -5,4 +5,4 @@
 [**--** **Common Commands**](https://github.com/teateatea/Outpost/wiki/Commands#common-commands)  
 [**--** **Local Outpost Commands**](https://github.com/teateatea/Outpost/wiki/Commands#local-outpost-commands)  
 [**--** **Player Information Commands**](https://github.com/teateatea/Outpost/wiki/Commands#player-information-commands)  
-[**Commands**](https://github.com/teateatea/Outpost/wiki/Player-Guide)  
+[**Player Guide**](https://github.com/teateatea/Outpost/wiki/Player-Guide)  
