@@ -1,1 +1,1 @@
-[Outpost](https://github.com/teateatea/Outpost/)
+[Home](https://github.com/teateatea/Outpost/wiki)
