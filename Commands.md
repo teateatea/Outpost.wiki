@@ -1,20 +1,20 @@
-There will be a really good summary here.
+There will be a really nice summary here.
 
-###Commands
- /outpost info - Learn about Outposts, in-game.
+###Common Commands
+ /outpost info <#> - Shows in-game documentation about Outposts.
 
- /outpost report - Report an issue or an idea.
+ /outpost report - Shows a list of links to report an issue or an idea.
 
  /outpost here - View or edit local outpost information
 
- /outpost list - View all outpost names and owners
+ /outpost list <#> - View all outpost names and owners
 
  /outpost player - View or edit player information
 
-  
-  
-###Capturing an Outpost
+###Local Outpost Commands
+/outpost influence - Shows the Influence board for the local Outpost.
 
-###Teams and Personal Colours
+###Player Information Commands
+/outpost teamcolour - Shows the list of available Teams.
 
-###Influence
+/outpost playercolour - Shows the list of available Personal Colours.
