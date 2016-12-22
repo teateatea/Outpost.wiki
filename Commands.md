@@ -1,5 +1,3 @@
-#Commands
-
 There will be a really good summary here.
 
 ###Commands
