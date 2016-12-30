@@ -23,4 +23,5 @@ You should have the following files in the Denizen scripts folder:
 \- outpost-capture-tasks.yml  
 \- outpost-commands.yml  
 \- outpost-tasks.yml  
-- **Reload denizen scripts**
+- **Reload denizen scripts**  
+You can do the */denizen reload scripts* command in-game.
