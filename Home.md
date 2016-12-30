@@ -15,6 +15,12 @@ Cheers!
 - VirtualPlayers plugin (https://dev.bukkit.org/projects/virtualplayers2)
 
 ###Installation:
-- Install all Requirements
-- Put all Outpost **.yml** files into the **.../plugins/Denizen/scripts** folder
-- Reload denizen scripts
+- **Install all Requirements**
+- **Put all Outpost .yml files into the .../plugins/Denizen/scripts folder**  
+You should have the following files in the Denizen scripts folder:  
+\- Message Contructor Library  
+\- outpost-action-bar.yml  
+\- outpost-capture-tasks.yml  
+\- outpost-commands.yml  
+\- outpost-tasks.yml  
+- **Reload denizen scripts**
