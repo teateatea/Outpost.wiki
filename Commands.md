@@ -1,6 +1,6 @@
-Outpost has a clickable menu!  
-A line that begins with a **+** means there's hoverable text.  
-A line that begins with a **>** means there's clickable text.
+**Outpost has a clickable in-game menu!**  
+**A line that begins with a + means there's hoverable text.**  
+**A line that begins with a > means there's clickable text.**
 
 I recommend using the common commands, and then mousing through the menu. I'm providing the more specific commands only as shortcuts. It's usually faster to click!
 
